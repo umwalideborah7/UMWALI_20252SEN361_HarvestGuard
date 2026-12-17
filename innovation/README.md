@@ -1,3 +1,4 @@
+<img width="890" height="310" alt="working on dashboard " src="https://github.com/user-attachments/assets/96f027c1-4c11-4115-9d03-588249569690" />
 
 # HarvestGuard Power BI Innovation
 
@@ -98,6 +99,8 @@ Database credentials must remain confidential and must never be committed to Git
 
 <img width="499" height="308" alt="Dashboard" src="https://github.com/user-attachments/assets/aad81dc0-3edf-4af4-81b4-541084f82c2a" />
 
+<img width="890" height="310" alt="working on dashboard " src="https://github.com/user-attachments/assets/5654e4de-a00a-49d4-b036-640dd1adf130" />
+<img width="425" height="207" alt="distict and crop name" src="https://github.com/user-attachments/assets/d52a584e-a1bd-4879-ab4f-13c1c8569d0b" />
 
 ## 11. Future Improvements
 
