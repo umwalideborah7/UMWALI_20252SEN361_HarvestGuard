@@ -1,4 +1,4 @@
-<img width="890" height="310" alt="working on dashboard " src="https://github.com/user-attachments/assets/96f027c1-4c11-4115-9d03-588249569690" />
+
 
 # HarvestGuard Power BI Innovation
 
@@ -110,4 +110,5 @@ Future improvements may include:
 - High-loss batch alerts based on approved business thresholds.
 - Additional seasonal analysis.
 - More detailed trend analysis across districts and crops.
+<img width="727" height="1003" alt="data_pipeline drawio" src="https://github.com/user-attachments/assets/bfc3b56f-d149-49b5-b29b-799edb399a6a" />
 
