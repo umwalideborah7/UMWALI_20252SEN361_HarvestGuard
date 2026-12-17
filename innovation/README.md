@@ -107,3 +107,4 @@ Future improvements may include:
 - High-loss batch alerts based on approved business thresholds.
 - Additional seasonal analysis.
 - More detailed trend analysis across districts and crops.
+
